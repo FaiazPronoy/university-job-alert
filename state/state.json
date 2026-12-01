@@ -1,8 +1,8 @@
 {
 "board_messages": [
-425,
-426,
-427
+428,
+429,
+430
 ],
 "catchup_version": 4,
 "items": {
@@ -6778,7 +6778,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-01T13:00:53.416944+00:00",
+"last_run": "2026-12-01T14:01:39.292491+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7055,7 +7055,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 206,
+"fails": 207,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7171,7 +7171,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 206,
+"fails": 207,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7246,7 +7246,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 206,
+"fails": 207,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7470,7 +7470,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 206,
+"fails": 207,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7479,7 +7479,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 206,
+"fails": 207,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7867,7 +7867,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 206,
+"fails": 207,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7876,7 +7876,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 206,
+"fails": 207,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7927,7 +7927,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 63,
+"fails": 64,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
