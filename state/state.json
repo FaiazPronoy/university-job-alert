@@ -1,7 +1,7 @@
 {
 "board_messages": [
-460,
-461
+462,
+463
 ],
 "catchup_version": 4,
 "items": {
@@ -1015,7 +1015,7 @@
 "deadline": "2026-12-17",
 "digested": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": "2026-12-17",
 "level": "possible",
 "notified": true,
@@ -6810,7 +6810,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-02T04:00:48.305003+00:00",
+"last_run": "2026-12-02T05:00:50.446704+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7087,7 +7087,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 221,
+"fails": 222,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7203,7 +7203,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 221,
+"fails": 222,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7278,7 +7278,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 221,
+"fails": 222,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7502,7 +7502,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 221,
+"fails": 222,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7511,7 +7511,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 221,
+"fails": 222,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7899,7 +7899,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 221,
+"fails": 222,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7908,7 +7908,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 221,
+"fails": 222,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7959,7 +7959,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 78,
+"fails": 79,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
