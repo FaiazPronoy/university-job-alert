@@ -1,7 +1,7 @@
 {
 "board_messages": [
-458,
-459
+460,
+461
 ],
 "catchup_version": 4,
 "items": {
@@ -475,6 +475,23 @@
 "title": "শিক্ষক নিয়োগের অনলাইন আবেদন",
 "university": "Jagannath University",
 "url": "https://www.hrm.erp.jnu.ac.bd/online_application"
+},
+"154676c00b91f80e9511": {
+"baseline": false,
+"category": "Officer/Admin",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"latest_date": "2027-12-31",
+"level": "strong",
+"notified": true,
+"page": "https://jobs.northsouth.edu/",
+"reminded": [],
+"title": "Office Manager",
+"university": "North South University",
+"url": "https://jobs.northsouth.edu/job/145"
 },
 "15c9df2f2283ee3a003f": {
 "category": "General circular",
@@ -6793,7 +6810,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-02T03:01:08.146229+00:00",
+"last_run": "2026-12-02T04:00:48.305003+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -6844,9 +6861,9 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 1,
+"fails": 0,
 "last_ok": "2026-12-02",
-"state": "conn_error",
+"state": "ok",
 "university": "Teletalk All Jobs",
 "zero_runs": 0
 },
@@ -7060,9 +7077,9 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 4,
+"fails": 0,
 "last_ok": "2026-12-02",
-"state": "blocked",
+"state": "ok",
 "university": "Dhaka Central University",
 "zero_runs": 0
 },
@@ -7070,7 +7087,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 220,
+"fails": 221,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7186,7 +7203,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 220,
+"fails": 221,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7195,10 +7212,10 @@
 "alerted": false,
 "baselined": true,
 "count": 151,
-"fails": 4,
+"fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
-"state": "timeout",
+"state": "ok",
 "university": "University of Dhaka",
 "zero_runs": 0
 },
@@ -7238,7 +7255,7 @@
 "https://jobs.northsouth.edu/": {
 "alerted": false,
 "baselined": true,
-"count": 2,
+"count": 3,
 "fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
@@ -7249,7 +7266,7 @@
 "https://jobs.northsouth.edu/index": {
 "alerted": false,
 "baselined": true,
-"count": 2,
+"count": 3,
 "fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
@@ -7261,7 +7278,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 220,
+"fails": 221,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7314,10 +7331,10 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 4,
+"fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
-"state": "blocked",
+"state": "ok",
 "university": "Northern University Bangladesh",
 "zero_runs": 0
 },
@@ -7485,7 +7502,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 220,
+"fails": 221,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7494,7 +7511,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 220,
+"fails": 221,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7882,7 +7899,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 220,
+"fails": 221,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7891,7 +7908,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 220,
+"fails": 221,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7942,7 +7959,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 77,
+"fails": 78,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
