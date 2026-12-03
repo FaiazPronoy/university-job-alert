@@ -1,7 +1,8 @@
 {
 "board_messages": [
-518,
-519
+520,
+521,
+522
 ],
 "catchup_version": 4,
 "items": {
@@ -3514,6 +3515,23 @@
 "university": "Green University of Bangladesh",
 "url": "https://archive-career.green.edu.bd/ads-lec/"
 },
+"7ab32abf020811c7c243": {
+"baseline": true,
+"category": "Teaching",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-03",
+"last_seen": "2026-12-03",
+"latest_date": "2025-10-07",
+"level": "strong",
+"notified": true,
+"page": "https://primeasia.edu.bd/career/faculty/",
+"reminded": [],
+"title": "Faculty Positions - 1995 views",
+"university": "Primeasia University",
+"url": "https://www.facebook.com/sharer/sharer.php?u=https://primeasia.edu.bd/career/faculty/"
+},
 "7b7bc3550d17f588ce42": {
 "baseline": false,
 "category": "General circular",
@@ -4805,6 +4823,22 @@
 "university": "University of Dhaka",
 "url": "https://jobs.du.ac.bd/job_details/333"
 },
+"b55587b574b54b920d06": {
+"baseline": false,
+"category": "Officer/Admin",
+"deadline": "2026-12-13",
+"digested": true,
+"first_seen": "2026-12-03",
+"last_seen": "2026-12-03",
+"latest_date": "2026-12-13",
+"level": "strong",
+"notified": true,
+"page": "https://buft.edu.bd/career",
+"reminded": [],
+"title": "Submission Address: - Registrar’s Office, BUFT, Nishatnagar (West side of Uttara), Turag, Dhaka-1230",
+"university": "BGMEA University of Fashion & Technology",
+"url": "https://buft.edu.bd/career"
+},
 "b625ea0410972fe8ed34": {
 "category": "Teaching",
 "deadline": null,
@@ -5425,6 +5459,22 @@
 "title": "Faculty Position",
 "university": "Victoria University of Bangladesh",
 "url": "https://vub.edu.bd/download/career/"
+},
+"ca9a799187f4c1b539d0": {
+"baseline": false,
+"category": "Career page update",
+"deadline": null,
+"digested": true,
+"first_seen": "2026-12-03",
+"last_seen": "2026-12-03",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"page": "https://www.bup.edu.bd/career",
+"reminded": [],
+"title": "62তম নিয়োগ বিজ্ঞপ্তি",
+"university": "Bangladesh University of Professionals",
+"url": "https://www.bup.edu.bd/career"
 },
 "cbfb737ac68b146d4541": {
 "category": "Officer/Admin",
@@ -6892,7 +6942,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-03T08:01:23.123762+00:00",
+"last_run": "2026-12-03T09:00:49.484701+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -6996,7 +7046,7 @@
 "https://buft.edu.bd/career": {
 "alerted": false,
 "baselined": true,
-"count": 10,
+"count": 11,
 "fails": 0,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
@@ -7159,9 +7209,9 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 1,
+"fails": 0,
 "last_ok": "2026-12-03",
-"state": "blocked",
+"state": "ok",
 "university": "Dhaka Central University",
 "zero_runs": 0
 },
@@ -7169,7 +7219,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 250,
+"fails": 251,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7285,7 +7335,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 250,
+"fails": 251,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7294,10 +7344,10 @@
 "alerted": false,
 "baselined": true,
 "count": 151,
-"fails": 1,
+"fails": 0,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
-"state": "timeout",
+"state": "ok",
 "university": "University of Dhaka",
 "zero_runs": 0
 },
@@ -7360,7 +7410,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 250,
+"fails": 251,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7413,10 +7463,10 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 1,
+"fails": 0,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
-"state": "blocked",
+"state": "ok",
 "university": "Northern University Bangladesh",
 "zero_runs": 0
 },
@@ -7584,7 +7634,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 250,
+"fails": 251,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7593,7 +7643,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 250,
+"fails": 251,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7981,7 +8031,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 250,
+"fails": 251,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7990,7 +8040,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 250,
+"fails": 251,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8041,7 +8091,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 107,
+"fails": 108,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
