@@ -1,8 +1,8 @@
 {
 "board_messages": [
-520,
-521,
-522
+523,
+524,
+525
 ],
 "catchup_version": 4,
 "items": {
@@ -1409,11 +1409,12 @@
 },
 "33bade0782ad71e11111": {
 "category": "Teaching",
-"deadline": "2026-09-10",
+"deadline": "2026-12-20",
 "digested": true,
+"extended_on": "2026-12-03",
 "first_seen": "2026-11-23",
 "last_seen": "2026-12-03",
-"latest_date": "2026-09-10",
+"latest_date": "2026-12-20",
 "level": "strong",
 "notified": true,
 "page": "https://career.bup.edu.bd/",
@@ -6942,7 +6943,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-03T09:00:49.484701+00:00",
+"last_run": "2026-12-03T10:00:52.087849+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7219,7 +7220,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 251,
+"fails": 252,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7335,7 +7336,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 251,
+"fails": 252,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7388,10 +7389,10 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
-"state": "ok",
+"state": "blocked",
 "university": "North South University",
 "zero_runs": 0
 },
@@ -7399,10 +7400,10 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
-"state": "ok",
+"state": "blocked",
 "university": "North South University",
 "zero_runs": 0
 },
@@ -7410,7 +7411,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 251,
+"fails": 252,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7634,7 +7635,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 251,
+"fails": 252,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7643,7 +7644,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 251,
+"fails": 252,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -8031,7 +8032,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 251,
+"fails": 252,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8040,7 +8041,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 251,
+"fails": 252,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8091,7 +8092,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 108,
+"fails": 109,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
