@@ -1,7 +1,7 @@
 {
 "board_messages": [
-516,
-517
+518,
+519
 ],
 "catchup_version": 4,
 "items": {
@@ -740,6 +740,22 @@
 "title": "শিক্ষক আপগ্রেডশনের অলনাইন আবেদন",
 "university": "Jagannath University",
 "url": "https://hrm.erp.jnu.ac.bd/faculty_upgradation_application"
+},
+"1de809d09a9a432f6bfa": {
+"baseline": false,
+"category": "Career page update",
+"deadline": null,
+"digested": true,
+"first_seen": "2026-12-03",
+"last_seen": "2026-12-03",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"page": "https://buft.edu.bd/career",
+"reminded": [],
+"title": "Assistant IT Officer (Software)",
+"university": "BGMEA University of Fashion & Technology",
+"url": "https://buft.edu.bd/career"
 },
 "1e6219f686893c93711b": {
 "category": "Officer/Admin",
@@ -5624,6 +5640,22 @@
 "university": "Islamic Arabic University",
 "url": "http://iau.edu.bd/wp-content/uploads/2026/10/reg13624.pdf"
 },
+"d35337df230f2ec981f0": {
+"baseline": false,
+"category": "Career page update",
+"deadline": null,
+"digested": true,
+"first_seen": "2026-12-03",
+"last_seen": "2026-12-03",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"page": "https://buft.edu.bd/career",
+"reminded": [],
+"title": "Assistant IT Officer (Hardware)",
+"university": "BGMEA University of Fashion & Technology",
+"url": "https://buft.edu.bd/career"
+},
 "d3b9b17920cf804c1e34": {
 "category": "Officer/Admin",
 "deadline": null,
@@ -6860,7 +6892,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-03T07:00:53.205347+00:00",
+"last_run": "2026-12-03T08:01:23.123762+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -6964,7 +6996,7 @@
 "https://buft.edu.bd/career": {
 "alerted": false,
 "baselined": true,
-"count": 8,
+"count": 10,
 "fails": 0,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
@@ -7127,9 +7159,9 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-03",
-"state": "ok",
+"state": "blocked",
 "university": "Dhaka Central University",
 "zero_runs": 0
 },
@@ -7137,7 +7169,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 249,
+"fails": 250,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7253,7 +7285,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 249,
+"fails": 250,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7262,10 +7294,10 @@
 "alerted": false,
 "baselined": true,
 "count": 151,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
-"state": "ok",
+"state": "timeout",
 "university": "University of Dhaka",
 "zero_runs": 0
 },
@@ -7328,7 +7360,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 249,
+"fails": 250,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7381,10 +7413,10 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
-"state": "ok",
+"state": "blocked",
 "university": "Northern University Bangladesh",
 "zero_runs": 0
 },
@@ -7552,7 +7584,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 249,
+"fails": 250,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7561,7 +7593,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 249,
+"fails": 250,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7949,7 +7981,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 249,
+"fails": 250,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -7958,7 +7990,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 249,
+"fails": 250,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8009,7 +8041,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 106,
+"fails": 107,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
