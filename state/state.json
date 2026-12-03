@@ -1,8 +1,8 @@
 {
 "board_messages": [
-550,
-551,
-552
+553,
+554,
+555
 ],
 "catchup_version": 4,
 "items": {
@@ -117,7 +117,7 @@
 "deadline": "2026-12-15",
 "digested": true,
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "latest_date": "2026-12-20",
 "level": "strong",
 "notified": true,
@@ -1157,6 +1157,22 @@
 "title": "শেকৃবি’র এনিম্যাল সাইন্স এন্ড ভেটেরিনারি মেডিসিন অনুষদের বিভাগীয় চেয়ারম্যান ও কোর্স শিক্ষকদের অবগতির জন্য লেভেল- 2 সেমিস্টার- 2 (জুলাই-ডিসেম্বর)/2019 অনলাইন ক্লাস সংক্রান্ত বিজ্ঞ",
 "university": "Sher-e-Bangla Agricultural University",
 "url": "https://www.sau.edu.bd/uploads/pdf/notice/2021-09-23_614c28df824bb.pdf"
+},
+"2bc65281b3068df655cd": {
+"baseline": false,
+"category": "Career page update",
+"deadline": null,
+"digested": true,
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"page": "https://career.bracu.ac.bd/#/available-jobs",
+"reminded": [],
+"title": "Career page-er 'no vacancy' lekha sore geche (04 Dec 2026)",
+"university": "BRAC University",
+"url": "https://career.bracu.ac.bd/#/available-jobs"
 },
 "2c1f7a88b9649eca76ed": {
 "category": "Officer/Admin",
@@ -6976,7 +6992,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-03T18:01:19.076897+00:00",
+"last_run": "2026-12-03T19:01:19.453728+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7112,10 +7128,10 @@
 "https://career.bracu.ac.bd/#/available-jobs": {
 "alerted": false,
 "baselined": true,
-"count": 1,
+"count": 2,
 "fails": 0,
 "last_ok": "2026-12-04",
-"no_vacancy": true,
+"no_vacancy": false,
 "state": "ok",
 "university": "BRAC University",
 "zero_runs": 0
@@ -7243,7 +7259,7 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 4,
+"fails": 5,
 "last_ok": "2026-12-03",
 "state": "blocked",
 "university": "Dhaka Central University",
@@ -7253,7 +7269,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 260,
+"fails": 261,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7369,7 +7385,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 260,
+"fails": 261,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7378,7 +7394,7 @@
 "alerted": false,
 "baselined": true,
 "count": 151,
-"fails": 4,
+"fails": 5,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "timeout",
@@ -7422,7 +7438,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 9,
+"fails": 10,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7433,7 +7449,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 9,
+"fails": 10,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7444,7 +7460,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 260,
+"fails": 261,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7497,7 +7513,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 8,
+"fails": 9,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "browser_error",
@@ -7668,7 +7684,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 260,
+"fails": 261,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7677,7 +7693,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 260,
+"fails": 261,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -8065,7 +8081,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 260,
+"fails": 261,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8074,7 +8090,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 260,
+"fails": 261,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8125,7 +8141,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 117,
+"fails": 118,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
