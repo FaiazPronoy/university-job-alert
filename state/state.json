@@ -1,8 +1,8 @@
 {
 "board_messages": [
-589,
-590,
-591
+592,
+593,
+594
 ],
 "catchup_version": 4,
 "items": {
@@ -7060,7 +7060,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-04T07:00:44.340169+00:00",
+"last_run": "2026-12-04T08:00:47.443736+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7337,7 +7337,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 273,
+"fails": 274,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7453,7 +7453,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 273,
+"fails": 274,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7506,7 +7506,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 22,
+"fails": 23,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7517,7 +7517,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 22,
+"fails": 23,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7528,7 +7528,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 273,
+"fails": 274,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7752,7 +7752,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 273,
+"fails": 274,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7761,7 +7761,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 273,
+"fails": 274,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -8149,7 +8149,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 273,
+"fails": 274,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8158,7 +8158,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 273,
+"fails": 274,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8209,7 +8209,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 130,
+"fails": 131,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
