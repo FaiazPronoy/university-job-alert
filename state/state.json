@@ -1,8 +1,8 @@
 {
 "board_messages": [
-592,
-593,
-594
+595,
+596,
+597
 ],
 "catchup_version": 4,
 "items": {
@@ -1632,6 +1632,23 @@
 "title": "CAREER OPPORTUNITY",
 "university": "Manarat International University",
 "url": "https://manarat.ac.bd/career-at-miu/"
+},
+"392b69dbed7486a3f043": {
+"baseline": true,
+"category": "Teaching",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"latest_date": "2025-10-07",
+"level": "strong",
+"notified": true,
+"page": "https://primeasia.edu.bd/career/faculty/",
+"reminded": [],
+"title": "Faculty Positions - 1996 views",
+"university": "Primeasia University",
+"url": "https://www.facebook.com/sharer/sharer.php?u=https://primeasia.edu.bd/career/faculty/"
 },
 "39726a4f804f59f328d4": {
 "category": "Career page update",
@@ -7060,7 +7077,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-04T08:00:47.443736+00:00",
+"last_run": "2026-12-04T08:42:36.291970+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7327,9 +7344,9 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-04",
-"state": "ok",
+"state": "blocked",
 "university": "Dhaka Central University",
 "zero_runs": 0
 },
@@ -7337,7 +7354,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 274,
+"fails": 275,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7453,7 +7470,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 274,
+"fails": 275,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7462,10 +7479,10 @@
 "alerted": false,
 "baselined": true,
 "count": 151,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-04",
 "no_vacancy": false,
-"state": "ok",
+"state": "timeout",
 "university": "University of Dhaka",
 "zero_runs": 0
 },
@@ -7506,7 +7523,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 23,
+"fails": 24,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7517,7 +7534,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 23,
+"fails": 24,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7528,7 +7545,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 274,
+"fails": 275,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7581,10 +7598,10 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-04",
 "no_vacancy": false,
-"state": "ok",
+"state": "blocked",
 "university": "Northern University Bangladesh",
 "zero_runs": 0
 },
@@ -7752,7 +7769,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 274,
+"fails": 275,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7761,7 +7778,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 274,
+"fails": 275,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -8149,7 +8166,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 274,
+"fails": 275,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8158,7 +8175,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 274,
+"fails": 275,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8209,7 +8226,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 131,
+"fails": 132,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
