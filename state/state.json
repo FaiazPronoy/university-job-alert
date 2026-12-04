@@ -1,8 +1,8 @@
 {
 "board_messages": [
-580,
-581,
-582
+583,
+584,
+585
 ],
 "catchup_version": 4,
 "items": {
@@ -4382,6 +4382,23 @@
 "university": "Islamic Arabic University",
 "url": "http://iau.edu.bd/wp-content/uploads/2026/01/reg246.pdf"
 },
+"a2144bd458bb76e02c23": {
+"baseline": false,
+"category": "Officer/Admin",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"latest_date": "2026-12-04",
+"level": "strong",
+"notified": true,
+"page": "https://www.sau.edu.bd/home/jobs/2",
+"reminded": [],
+"title": "Job Circular for Officer",
+"university": "Sher-e-Bangla Agricultural University",
+"url": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-04_6b124607e9294.pdf"
+},
 "a244ff0db4fcc8bbdb24": {
 "category": "Officer/Admin",
 "deadline": "2026-07-07",
@@ -4632,6 +4649,23 @@
 "title": "Recruitment Notice",
 "university": "University of Development Alternative",
 "url": "https://uoda.edu.bd/notice-board/academic-calendar-for-2023"
+},
+"aa50ce28bea1e03eb997": {
+"baseline": false,
+"category": "Officer/Admin",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"latest_date": "2026-12-04",
+"level": "strong",
+"notified": true,
+"page": "https://www.sau.edu.bd/home/jobs/2",
+"reminded": [],
+"title": "Qualification for Officer",
+"university": "Sher-e-Bangla Agricultural University",
+"url": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-04_6b12463f1ff29.pdf"
 },
 "acfbc0332cd7240994f5": {
 "category": "Teaching",
@@ -5180,6 +5214,23 @@
 "university": "Islamic Arabic University",
 "url": "http://iau.edu.bd/wp-content/uploads/2025/04/অধিভুক্ত-মাদরাসা-pdf_0001.pdf"
 },
+"be374053e14789f1a7ca": {
+"baseline": false,
+"category": "Teaching",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"latest_date": "2026-12-04",
+"level": "strong",
+"notified": true,
+"page": "https://www.sau.edu.bd/home/jobs/1",
+"reminded": [],
+"title": "Qualification for Teacher",
+"university": "Sher-e-Bangla Agricultural University",
+"url": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-04_6b12454693ed1.pdf"
+},
 "bf3eaf4f56c1139cf9d2": {
 "category": "General circular",
 "deadline": null,
@@ -5493,6 +5544,23 @@
 "title": "Faculty Position",
 "university": "Victoria University of Bangladesh",
 "url": "https://vub.edu.bd/download/career/"
+},
+"ca6f253529e49a439df2": {
+"baseline": false,
+"category": "Teaching",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"latest_date": "2026-12-04",
+"level": "strong",
+"notified": true,
+"page": "https://www.sau.edu.bd/home/jobs/1",
+"reminded": [],
+"title": "Job Circular for Teacher",
+"university": "Sher-e-Bangla Agricultural University",
+"url": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-04_6b12451dc8026.pdf"
 },
 "ca9a799187f4c1b539d0": {
 "baseline": false,
@@ -6992,7 +7060,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-04T04:01:18.513862+00:00",
+"last_run": "2026-12-04T05:00:59.739795+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7259,7 +7327,7 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-04",
 "state": "blocked",
 "university": "Dhaka Central University",
@@ -7269,7 +7337,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 270,
+"fails": 271,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7385,7 +7453,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 270,
+"fails": 271,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7394,7 +7462,7 @@
 "alerted": false,
 "baselined": true,
 "count": 151,
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-04",
 "no_vacancy": false,
 "state": "timeout",
@@ -7438,7 +7506,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 19,
+"fails": 20,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7449,7 +7517,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 19,
+"fails": 20,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7460,7 +7528,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 270,
+"fails": 271,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7513,7 +7581,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 18,
+"fails": 19,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "browser_error",
@@ -7684,7 +7752,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 270,
+"fails": 271,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7693,7 +7761,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 270,
+"fails": 271,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -8081,7 +8149,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 270,
+"fails": 271,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8090,7 +8158,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 270,
+"fails": 271,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8141,7 +8209,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 127,
+"fails": 128,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
