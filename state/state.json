@@ -1,8 +1,8 @@
 {
 "board_messages": [
-679,
-680,
-681
+682,
+683,
+684
 ],
 "catchup_version": 4,
 "items": {
@@ -4879,6 +4879,22 @@
 "university": "Grameen University",
 "url": "https://career.grameenu.ac/job-details/1007"
 },
+"b514ce48812ea4f0e62f": {
+"baseline": false,
+"category": "Teaching",
+"deadline": null,
+"digested": true,
+"first_seen": "2026-12-05",
+"last_seen": "2026-12-05",
+"latest_date": "2026-12-05",
+"level": "strong",
+"notified": true,
+"page": "https://www.easternuni.edu.bd/career",
+"reminded": [],
+"title": "Faculty Spring 2027_05 Dec 2026",
+"university": "Eastern University",
+"url": "https://www.easternuni.edu.bd/career"
+},
 "b53c6f06d65371be4dd1": {
 "category": "Officer/Admin",
 "deadline": null,
@@ -5595,6 +5611,22 @@
 "title": "62তম নিয়োগ বিজ্ঞপ্তি",
 "university": "Bangladesh University of Professionals",
 "url": "https://www.bup.edu.bd/career"
+},
+"cb7d07fcc65f2f5fa5f6": {
+"baseline": false,
+"category": "Teaching",
+"deadline": "2026-12-19",
+"digested": true,
+"first_seen": "2026-12-05",
+"last_seen": "2026-12-05",
+"latest_date": "2026-12-19",
+"level": "strong",
+"notified": true,
+"page": "https://www.easternuni.edu.bd/career",
+"reminded": [],
+"title": "Download Job Description (PDF)",
+"university": "Eastern University",
+"url": "https://webapi.easternuni.edu.bd/media/career/Associate_Professor_Civil.pdf"
 },
 "cbfb737ac68b146d4541": {
 "category": "Officer/Admin",
@@ -7078,7 +7110,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-11-29",
-"last_run": "2026-12-05T09:01:11.386688+00:00",
+"last_run": "2026-12-05T10:00:49.569667+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7345,9 +7377,9 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 3,
+"fails": 0,
 "last_ok": "2026-12-05",
-"state": "blocked",
+"state": "ok",
 "university": "Dhaka Central University",
 "zero_runs": 0
 },
@@ -7355,7 +7387,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 303,
+"fails": 304,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7471,7 +7503,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 303,
+"fails": 304,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7480,10 +7512,10 @@
 "alerted": false,
 "baselined": true,
 "count": 151,
-"fails": 3,
+"fails": 0,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
-"state": "timeout",
+"state": "ok",
 "university": "University of Dhaka",
 "zero_runs": 0
 },
@@ -7524,7 +7556,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 52,
+"fails": 53,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7535,7 +7567,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 52,
+"fails": 53,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7546,7 +7578,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 303,
+"fails": 304,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7599,7 +7631,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 10,
+"fails": 11,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
 "state": "server_error",
@@ -7770,7 +7802,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 303,
+"fails": 304,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7779,7 +7811,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 303,
+"fails": 304,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7999,7 +8031,7 @@
 "https://www.easternuni.edu.bd/career": {
 "alerted": false,
 "baselined": true,
-"count": 7,
+"count": 2,
 "fails": 0,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
@@ -8167,7 +8199,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 303,
+"fails": 304,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8176,7 +8208,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 303,
+"fails": 304,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8227,7 +8259,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 160,
+"fails": 161,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
