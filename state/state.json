@@ -1,8 +1,8 @@
 {
 "board_messages": [
-781,
-782,
-783
+784,
+785,
+786
 ],
 "catchup_version": 4,
 "items": {
@@ -7175,7 +7175,7 @@
 },
 "last_digest": "2026-11-24",
 "last_manual": "2026-12-06",
-"last_run": "2026-12-06T15:00:50.657465+00:00",
+"last_run": "2026-12-06T16:00:47.954343+00:00",
 "pending_open": [],
 "rules_version": 4,
 "sources": {
@@ -7452,7 +7452,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 336,
+"fails": 337,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7568,7 +7568,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 336,
+"fails": 337,
 "state": "blocked",
 "university": "Dhaka International University",
 "zero_runs": 0
@@ -7621,7 +7621,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 85,
+"fails": 86,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7632,7 +7632,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 85,
+"fails": 86,
 "last_ok": "2026-12-03",
 "no_vacancy": false,
 "state": "blocked",
@@ -7643,7 +7643,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 336,
+"fails": 337,
 "state": "bot_check",
 "university": "World University of Bangladesh",
 "zero_runs": 0
@@ -7696,7 +7696,7 @@
 "alerted": false,
 "baselined": true,
 "count": 2,
-"fails": 43,
+"fails": 44,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
 "state": "server_error",
@@ -7867,7 +7867,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 336,
+"fails": 337,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -7876,7 +7876,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 336,
+"fails": 337,
 "state": "blocked",
 "university": "Tagore University of Creative Arts",
 "zero_runs": 0
@@ -8264,7 +8264,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 336,
+"fails": 337,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8273,7 +8273,7 @@
 "alerted": true,
 "baselined": false,
 "count": 0,
-"fails": 336,
+"fails": 337,
 "state": "bot_check",
 "university": "Royal University of Dhaka",
 "zero_runs": 0
@@ -8324,7 +8324,7 @@
 "alerted": false,
 "baselined": true,
 "count": 3,
-"fails": 193,
+"fails": 194,
 "last_ok": "2026-11-29",
 "no_vacancy": false,
 "state": "not_found",
@@ -8356,7 +8356,7 @@
 "https://www.uttara.ac.bd/career/": {
 "alerted": false,
 "baselined": true,
-"count": 5,
+"count": 4,
 "fails": 0,
 "last_ok": "2026-12-06",
 "no_vacancy": false,
